@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LURE — Elevated Fashion for Every Figure</title>
+  <meta name="description" content="Discover elevated fashion at LURE. Shop beautiful dresses, coordinated sets, stylish tops and bonnets in Accra and Kumasi, Ghana.">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo">LURE <span>by</span> SALMA</a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <nav class="nav-links">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="#about">About</a>
+      </nav>
+      <button class="cart-btn" data-cart-open aria-label="Open cart">
+        Cart <span class="badge" data-cart-count>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">The LURE Collection</p>
+          <h1>Style that speaks. Confidence that stays.</h1>
+          <p class="lead">Discover elevated fashion designed to celebrate every figure. Explore beautiful dresses, coordinated sets, stylish tops and bonnets made to bring confidence and effortless style to every moment.</p>
+          <div class="hero-actions">
+            <a href="shop.html" class="btn">Shop the collection</a>
+            <a href="#featured" class="btn btn-ghost">Explore bestsellers</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="blob b1"></div>
+          <div class="blob b2"></div>
+          <div class="blob b3"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="perks">
+      <div class="container perks-grid">
+        <div>
+          <strong>Fashion for every figure</strong>
+          <span>Find styles that celebrate you</span>
+        </div>
+        <div>
+          <strong>Find your signature style</strong>
+          <span>Fashion for every occasion</span>
+        </div>
+        <div>
+          <strong>Shop LURE in Ghana</strong>
+          <span>Accra and Kumasi showrooms</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head">
+          <h2>Bestsellers</h2>
+          <a href="shop.html" class="link">View all →</a>
+        </div>
+        <div class="product-grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Shop by category</h2>
+        </div>
+        <div class="category-grid" id="category-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about">
+        <h2>About LURE</h2>
+        <p>LURE is your destination for elevated fashion that celebrates confidence, individuality and effortless style. From beautiful dresses and coordinated sets to stylish tops and bonnets, discover pieces selected to make you feel confident in every moment. Visit us in East Legon, Accra, or at SG Mall, Kumasi.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> LURE. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="overlay" data-cart-close></div>
+
+  <aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+    <div class="cart-head">
+      <h2>Your cart</h2>
+      <button class="icon-btn" data-cart-close aria-label="Close cart">✕</button>
+    </div>
+
+    <ul class="cart-items" id="cart-items"></ul>
+
+    <div class="cart-foot">
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cart-total">GH₵0.00</strong>
+      </div>
+      <button class="btn btn-block" data-checkout>Checkout</button>
+    </div>
+  </aside>
+
+  <!-- JavaScript -->
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
